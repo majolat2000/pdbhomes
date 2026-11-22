@@ -395,7 +395,7 @@ export default function ContactPage() {
                   <Clock className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <div>
                     <span className="font-bold text-slate-800 block">Working Hours</span>
-                    <span>Monday &ndash; Saturday: 8:00 AM &ndash; 6:00 PM</span>
+                    <span>Monday &ndash; Saturday: 9:00 AM &ndash; 5:00 PM</span>
                   </div>
                 </div>
               </div>

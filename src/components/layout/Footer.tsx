@@ -93,7 +93,7 @@ export function Footer() {
               </div>
               <div className="flex items-center gap-2">
                 <Clock className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Mon &ndash; Sat: 8:00 AM &ndash; 6:00 PM</span>
+                <span>Mon &ndash; Sat: 9:00 AM &ndash; 5:00 PM</span>
               </div>
             </div>
 
