@@ -29,8 +29,7 @@ const featuredVideos: VideoTour[] = [
     poster: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80",
     title: "5-Bedroom Detached Duplex Walkthrough",
     location: "Lekki Phase 1, Lagos",
-    type: "Detached Duplex",
-    priceEstimate: "₦380,000,000",
+    type: "WHAT TO EXPECT",
     description: "Interior walkthrough showcasing double-volume living room, fitted kitchen, en-suite bedrooms, and private pool.",
   },
   {
@@ -39,8 +38,7 @@ const featuredVideos: VideoTour[] = [
     poster: "/apartment.jpeg",
     title: "Serviced Contemporary Residence",
     location: "Ikoyi / Victoria Island, Lagos",
-    type: "Serviced Residence",
-    priceEstimate: "For Sale & Rent",
+    type: "WHAT TO EXPECT",
     description: "Contemporary finishing, ample natural light, fitted sanitary wares, and 24/7 serviced compound facilities.",
   },
   {
@@ -49,8 +47,7 @@ const featuredVideos: VideoTour[] = [
     poster: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=80",
     title: "Gated Family Estate Home",
     location: "Mainland & Ajah Enclaves, Lagos",
-    type: "Family Home",
-    priceEstimate: "Affordable to Luxury",
+    type: "WHAT TO EXPECT",
     description: "Spacious compound, verified title documentation, perimeter security, and serene residential surroundings.",
   },
 ];
